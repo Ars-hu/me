@@ -1,0 +1,89 @@
+Глухой дом · этап 5. Проверка исходников из Hollow-Stage5.zip
+Полный прогон на 4.3 и 4.7.2, затем Stage4 на 4.3 с --mobile-preview.
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+Stage 1: 39 checks, 0 failures
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+Stage 2: 110 checks, 0 failures
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+Stage 3: 249 checks, 0 failures
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+Physical access: 200 checks, 0 failures
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+Rare pairs 88 / 1000 · first seed 6 · candidate slots 123
+Stage 4: 1091 checks, 0 failures
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+Stage 5: 95 checks, 0 failures
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Stage 1: 39 checks, 0 failures
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Stage 2: 110 checks, 0 failures
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Stage 3: 249 checks, 0 failures
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Physical access: 200 checks, 0 failures
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Rare pairs 88 / 1000 · first seed 6 · candidate slots 123
+Stage 4: 1091 checks, 0 failures
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Stage 5: 95 checks, 0 failures
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+Rare pairs 88 / 1000 · first seed 6 · candidate slots 123
+Stage 4: 1091 checks, 0 failures
+Повтор забега и возврат в главное меню
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+restarted 1
+menu true
+Linux x86_64, запуск готовой сборки на 6 кадров
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+Vulkan 1.4.305 - Forward+ - Using Device #0: Unknown - llvmpipe (LLVM 19.1.7, 256 bits)
+
+Linux exit 0
+Контрольные кадры проекта на программном Vulkan. Это не замер производительности устройства.
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+Vulkan 1.4.305 - Forward+ - Using Device #0: Unknown - llvmpipe (LLVM 19.1.7, 256 bits)
+
+saved menu
+saved watcher
+saved pause
+saved caught
+saved loss
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+Vulkan 1.4.305 - Forward Mobile - Using Device #0: Unknown - llvmpipe (LLVM 19.1.7, 256 bits)
+
+saved menu
+saved watcher
+Отладочный APK
+package: name='org.hollowhouse.listener' versionCode='1' versionName='1.0' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'
+sdkVersion:'21'
+targetSdkVersion:'34'
+uses-permission: name='android.permission.VIBRATE'
+  uses-feature: name='android.hardware.vulkan.level'
+  uses-feature: name='android.hardware.vulkan.version'
+native-code: 'arm64-v8a'
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Дистрибутивы
+Hollow-Stage5.zip: OK
+Hollow-Android-arm64.apk: OK
+Hollow-Windows-x86_64.zip: OK
+Hollow-Linux-x86_64.zip: OK

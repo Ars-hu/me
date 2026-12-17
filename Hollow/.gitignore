@@ -1,0 +1,8 @@
+.godot/
+*.tmp
+*.zip
+android/build/
+*.keystore
+*.jks
+*.apk
+*.aab
